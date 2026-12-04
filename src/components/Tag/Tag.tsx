@@ -8,7 +8,7 @@ type TagProps = {
 };
 
 export const Tag = ({ elementType: Tag = "span", className, children }: TagProps) => {
-  return <Tag className={[styles.list, className].filter(Boolean).join(" ")}>{children}</Tag>;
+  return <Tag className={[styles.tag, className].filter(Boolean).join(" ")}>{children}</Tag>;
 };
 
 type TagListProps = {

@@ -333,7 +333,7 @@ export const projects = [
 export const experience = [
   {
     id: "connect2network",
-    role: "Software Developer (Contract)",
+    role: "Software Engineer (Contract)",
     company: "Connect2Network",
     location: "Toronto, ON",
     start: "2026-05",
@@ -349,7 +349,7 @@ export const experience = [
   },
   {
     id: "goeasy",
-    role: "Junior Software Developer Intern",
+    role: "Software Engineer Intern",
     company: "goeasy",
     location: "Mississauga, ON",
     start: "2025-09",
@@ -379,7 +379,7 @@ export const experience = [
   },
   {
     id: "soudelka",
-    role: "Junior Software Developer Intern",
+    role: "Software Engineer Intern",
     company: "Soudelka Technologies",
     location: "Toronto, ON",
     start: "2025-05",

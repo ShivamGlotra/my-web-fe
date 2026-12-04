@@ -1,4 +1,5 @@
 import { About } from "@/components/About";
+import { ExperienceSection } from "@/components/Experience";
 import { Hero } from "@/components/Hero/Hero";
 import { HowIWork } from "@/components/HowIWork";
 import { FeaturedProjects, MoreProjects } from "@/components/Projects";
@@ -10,6 +11,7 @@ const HomePage = () => {
       <FeaturedProjects />
       <HowIWork />
       <MoreProjects />
+      <ExperienceSection />
       <About />
     </>
   );

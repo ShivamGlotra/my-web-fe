@@ -8,7 +8,6 @@ export const HowIWork = async () => {
   return (
     <Section
       id="how"
-      tone="deep"
       eyebrow="How I work"
       title="What I bring to a development team"
       intro="Five habits from three developer roles and years of running a busy restaurant floor."
