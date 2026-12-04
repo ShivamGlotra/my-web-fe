@@ -9,7 +9,7 @@ export const About = async () => {
   const [about, skillGroups] = await Promise.all([getAbout(), getSkillGroups()]);
 
   return (
-    <Section id="about" title="About" tone="deep">
+    <Section id="about" title="About" tone="band">
       <div className={styles.intro}>
         <Text size="lead">{about.lead}</Text>
         {about.paragraphs.map((paragraph) => (
