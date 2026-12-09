@@ -19,6 +19,7 @@ type WithTitleProps = BaseSectionProps & {
   // Small label above the title, for example "About me" or "Projects"
   eyebrow?: string;
   intro?: ReactNode;
+  labelledBy?: string;
 };
 
 type WithoutTitleProps = BaseSectionProps & {
@@ -26,12 +27,22 @@ type WithoutTitleProps = BaseSectionProps & {
   id?: string;
   eyebrow?: undefined;
   intro?: undefined;
+  labelledBy?: string;
 };
 
 type SectionProps = WithTitleProps | WithoutTitleProps;
 
-export const Section = ({ id, title, intro, tone = "plain", eyebrow, className, children }: SectionProps) => {
-  const headingId = title ? `${id}-heading` : undefined;
+export const Section = ({
+  id,
+  title,
+  intro,
+  tone = "plain",
+  labelledBy,
+  eyebrow,
+  className,
+  children,
+}: SectionProps) => {
+  const headingId = title ? `${id}-heading` : labelledBy;
   const classes = [styles.section, styles[tone], className].filter(Boolean).join(" ");
 
   return (
