@@ -1,0 +1,50 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.intro {
+  display: grid;
+  justify-items: start;
+  gap: 1.5rem;
+}
+
+.titleGroup {
+  display: grid;
+  gap: 0.875rem;
+  margin: 0;
+}
+
+.intro .title {
+  font-size: clamp(2.75rem, 2rem + 2.5vw, 3.5rem); // 44 → 56px
+}
+
+.body {
+  max-width: 30em;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.formCard {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 64rem) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4.5rem;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .actions > * {
+    flex: 1 1 100%;
+  }
+}

@@ -28,7 +28,7 @@ type ContactFormProps = {
   // The email address to use in the "email me directly" link in the error message as a fallback if the form submission fails.
   email: string;
 };
-export const useContactForm = ({ email }: ContactFormProps) => {
+export const ContactForm = ({ email }: ContactFormProps) => {
   const [formData, setFormData] = useState<ContactFormData>(EMPTY_FORM);
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<ContactFormErrors>({});
