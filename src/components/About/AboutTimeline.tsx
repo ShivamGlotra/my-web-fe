@@ -18,7 +18,7 @@ export const AboutTimeline = ({ timeline }: AboutTimelineProps) => {
   return (
     <ol className={styles.timeline}>
       {timeline.map((entry) => {
-        const learningsId = `learning-${slugify(entry.title)}`;
+        const learningsId = `learning-${entry.title}`;
 
         return (
           <li key={entry.id} className={styles.entry}>

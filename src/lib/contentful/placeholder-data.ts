@@ -24,7 +24,7 @@ export const siteSettings = {
   ],
   footerTagline: "A Computer Science student building reliable, accessible software across web, mobile and backend.",
   seo: {
-    title: "Shivam Glotra · Full-stack developer",
+    title: "Shivam Glotra | Full-stack developer",
     description:
       "Third-year Computer Science student at York University building full-stack software with React, Next.js, Node.js, Flutter and PostgreSQL.",
   },
