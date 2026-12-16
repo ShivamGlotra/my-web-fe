@@ -9,7 +9,10 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "contentful:migrate": "node --env-file=.env contentful/scripts/contentful-migrate.mts",
+    "contenfull-create-content-types": "npm run contentful:migrate -- contentful/migrations/01-initial-model.mts",
+    "contentful:seed": "node --env-file=.env contentful/scripts/seed.mts"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
@@ -24,6 +27,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "contentful-migration": "^5.1.1",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
     "eslint-config-prettier": "^10.1.8",
