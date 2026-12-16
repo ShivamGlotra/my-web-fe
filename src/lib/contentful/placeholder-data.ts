@@ -241,7 +241,13 @@ export const projects = [
       "Contentful as headless CMS, deployed on AWS",
     ],
     stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Contentful", "AWS"],
-    links: { github: "https://github.com/ShivamGlotra/InUno-FE" },
+    links: { github: "https://github.com/ShivamGlotra/InUno-FE", live: "" },
+    overview: "",
+    learned: [
+      "How to structure a full-stack app with Next.js, Node.js and PostgreSQL",
+      "How to integrate Contentful as a headless CMS",
+      "How to deploy a full-stack app on AWS",
+    ],
   },
   {
     slug: "workout-app",
