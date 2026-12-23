@@ -74,4 +74,7 @@ jobs:
       - name: Run Build
         run: npm run build
         env:
+          CONTENTFUL_SPACE_ID: ${{ secrets.CONTENTFUL_SPACE_ID }}
+          CONTENTFUL_DELIVERY_TOKEN: ${{ secrets.CONTENTFUL_DELIVERY_TOKEN }}
+          CONTENTFUL_ENVIRONMENT: master
           NEXT_TELEMETRY_DISABLED: 1

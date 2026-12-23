@@ -8,12 +8,6 @@ type AboutTimelineProps = {
   timeline: AboutEntry[];
 };
 
-const slugify = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-
 export const AboutTimeline = ({ timeline }: AboutTimelineProps) => {
   return (
     <ol className={styles.timeline}>

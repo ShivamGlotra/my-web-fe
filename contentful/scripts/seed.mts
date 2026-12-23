@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { createClient } from "contentful-management";
-import * as data from "../../src/lib/contentful/placeholder-data.ts";
+import * as data from "../../src/lib/contentful/seed-data.ts";
 
 const {
   CONTENTFUL_SPACE_ID,

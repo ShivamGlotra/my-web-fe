@@ -29,7 +29,7 @@ export type SiteSettings = {
   cvUrl: string;
   socialLinks: SocialLink[];
   footerTagline: string;
-  seo: { title: string; description: string };
+  seo: { title: string; description: string } | undefined;
 };
 
 // ---------- Homepage sections ----------
@@ -63,7 +63,7 @@ export type AboutEntry = {
 };
 
 export type About = {
-  heading: string;
+  heading?: string;
   lead: string;
   paragraphs: string[];
   timeline: AboutEntry[];
@@ -104,6 +104,7 @@ export type Experience = {
   start: YearMonth;
   /** null means "present". */
   end: YearMonth | null;
+  type?: string;
   highlights: string[];
   stack: string[];
   /** "background" is the smaller card for non-developer roles. */
