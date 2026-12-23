@@ -48,7 +48,7 @@ export const Hero = async () => {
           </div>
 
           <div className={styles.media}>
-            <HeroPhoto photo={hero.photo} name={site.firstName} location={site.location} />
+            <HeroPhoto photo={hero.photo} name={site.firstName + " " + site.lastName} location={site.location} />
           </div>
         </div>
 

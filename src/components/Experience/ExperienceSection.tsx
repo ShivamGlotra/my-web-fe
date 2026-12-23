@@ -1,10 +1,10 @@
 import styles from "./ExperienceSection.module.scss";
 import { ExperienceItem } from "./ExperienceItem";
-import { getExperiences } from "@/lib/contentful";
+import { getExperience } from "@/lib/contentful";
 import { Section } from "@/components/Section";
 
 export const ExperienceSection = async () => {
-  const experiences = await getExperiences();
+  const experiences = await getExperience();
 
   const roles = experiences.filter((job) => job.kind === "developer").sort((a, b) => b.start.localeCompare(a.start)); // newest first
 

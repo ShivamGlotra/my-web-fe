@@ -26,6 +26,8 @@ export const formatDateRange = (start: YearMonth, end: YearMonth | null): string
   return `${formatYearMonth(start)} – ${end ? formatYearMonth(end) : "present"}`;
 };
 
+export const yearToMonth = (date: string): YearMonth => date.slice(0, 7) as YearMonth;
+
 export type ProjectGroup = "fullstack" | "other";
 
 export const PROJECT_GROUP: Record<ProjectCategory, ProjectGroup> = {
