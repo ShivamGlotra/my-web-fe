@@ -9,7 +9,7 @@ import {
 } from "@/lib/validations/contact.schema";
 import { SubmitEvent, useEffect, useRef, useState } from "react";
 import styles from "./ContactForm.module.scss";
-import { submitContactForm } from "@/lib/api/contact";
+import { submitContactFormToEmail } from "@/lib/api/contact";
 import { Alert } from "@/components/Alert";
 import { Button } from "@/components/Button";
 import { Link } from "@/components/Link/Link";
@@ -72,7 +72,8 @@ export const ContactForm = ({ email }: ContactFormProps) => {
     }
 
     setStatus("submitting");
-    const result = await submitContactForm(contactSchema.parse(formData));
+    // const result = await submitContactForm(contactSchema.parse(formData));
+    const result = await submitContactFormToEmail(formData);
     setStatus(result.success === true ? "success" : "error");
     setFocusRequest((n) => n + 1);
   };
