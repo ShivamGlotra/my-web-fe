@@ -3,7 +3,7 @@ import styles from "./PrincipalCard.module.scss";
 import type { Principle } from "@/types/content";
 import { Heading } from "@/components/Heading";
 import { Text } from "@/components/Text";
-import Image from "next/image";
+import { SiteImage } from "@/components/SiteImage";
 
 type PrincipalCardProps = {
   principle: Principle;
@@ -16,11 +16,8 @@ export const PrincipalCard = ({ principle }: PrincipalCardProps) => {
     <Card type="li" className={styles.card}>
       <div className={styles.art}>
         {illustration ? (
-          <Image
-            src={illustration.url}
-            alt={illustration.alt}
-            width={illustration.width}
-            height={illustration.height}
+          <SiteImage
+            image={illustration}
             sizes="(min-width: 64rem) 230px, (min-width: 30rem) 50vw, 100vw"
             className={styles.image}
           />

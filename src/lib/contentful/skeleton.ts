@@ -60,7 +60,7 @@ export type HeroSkeleton = EntrySkeletonType<
     headline: EntryFieldTypes.Symbol;
     intro: EntryFieldTypes.Text;
     question?: EntryFieldTypes.Symbol;
-    photo?: EntryFieldTypes.AssetLink;
+    photo: EntryFieldTypes.AssetLink;
   },
   "hero"
 >;

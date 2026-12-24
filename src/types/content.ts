@@ -40,7 +40,6 @@ export type Hero = {
   eyebrow: string;
   headline: string;
   intro: string;
-  /** Rendered in bold at the end of the intro. */
   question: string;
   photo?: ImageAsset;
 };
