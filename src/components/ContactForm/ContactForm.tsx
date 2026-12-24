@@ -73,7 +73,7 @@ export const ContactForm = ({ email }: ContactFormProps) => {
 
     setStatus("submitting");
     // const result = await submitContactForm(contactSchema.parse(formData));
-    const result = await submitContactFormToEmail(formData);
+    const result = await submitContactFormToEmail(contactSchema.parse(formData));
     setStatus(result.success === true ? "success" : "error");
     setFocusRequest((n) => n + 1);
   };
