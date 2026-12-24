@@ -1,6 +1,6 @@
 import { ImageAsset } from "@/types/content";
 import styles from "./HeroPhoto.module.scss";
-import Image from "next/image";
+import { SiteImage } from "@/components/SiteImage";
 
 type HeroPhotoProps = {
   photo?: ImageAsset;
@@ -14,15 +14,7 @@ export const HeroPhoto = ({ photo, name, location }: HeroPhotoProps) => {
   return (
     <figure className={styles.photo}>
       {hasPhoto ? (
-        <Image
-          src={photo?.url || ""}
-          alt={photo?.alt || ""}
-          width={photo?.width || 0}
-          height={photo?.height || 0}
-          sizes="(min-width: 64rem) 470px, 240px"
-          priority
-          className={styles.image}
-        />
+        <SiteImage image={photo} sizes="(min-width: 64rem) 470px, 240px" preload className={styles.image} />
       ) : (
         // <>
         //   <span className={styles.placeholder} aria-hidden="true">
