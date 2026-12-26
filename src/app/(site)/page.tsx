@@ -3,6 +3,7 @@ import { ContactSection } from "@/components/Contact";
 import { ExperienceSection } from "@/components/Experience";
 import { Hero } from "@/components/Hero/Hero";
 import { HowIWork } from "@/components/HowIWork";
+import { PersonJsonLd } from "@/components/PersonJsonLd";
 import { FeaturedProjects, MoreProjects } from "@/components/Projects";
 import { getSiteSettings } from "@/lib/contentful";
 import { pageMetadata } from "@/lib/metadata";
@@ -13,8 +14,8 @@ export const generateMetadata = async (): Promise<Metadata> => {
 
   return pageMetadata({
     site,
-    title: site.seo.title,
-    description: site.seo.description,
+    title: site.seo?.title ?? `${site.firstName} ${site.lastName} | ${site.role}`,
+    description: site.seo?.description ?? `Portfolio of ${site.firstName} ${site.lastName}, ${site.role}`,
     path: "/",
   });
 };
@@ -22,6 +23,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
 const HomePage = () => {
   return (
     <>
+      <PersonJsonLd /> {/* JSON-LD for SEO */}
       <Hero /> {/* plain */}
       <FeaturedProjects /> {/* band,  id="work" */}
       <HowIWork /> {/* plain(default),  id="how" */}

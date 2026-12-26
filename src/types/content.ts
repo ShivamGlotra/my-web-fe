@@ -29,7 +29,7 @@ export type SiteSettings = {
   cvUrl: string;
   socialLinks: SocialLink[];
   footerTagline: string;
-  seo: { title: string; description: string };
+  seo: { title: string; description: string } | undefined;
 };
 
 // ---------- Homepage sections ----------

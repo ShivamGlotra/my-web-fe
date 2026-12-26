@@ -7,7 +7,6 @@ type TimelinePhotoProps = {
 };
 
 export const TimelinePhoto = ({ photo }: TimelinePhotoProps) => {
-  if (!photo) return null;
   const hasPhoto = Boolean(photo?.url && photo?.width && photo?.height && photo?.alt);
   return (
     <figure className={styles.photo}>
