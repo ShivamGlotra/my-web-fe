@@ -48,4 +48,3 @@ next-env.d.ts
 # To be removed before deploying to production
 update-issues.sh
 new-ticket.sh
-public/images

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Crimson_Pro, Montserrat } from "next/font/google";
 import "@/styles/main.scss";
 import { themeScript } from "@/lib/theme";
+import { SITE_URL } from "@/lib/metadata";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -19,6 +20,7 @@ const crimsonPro = Crimson_Pro({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Shivam Glotra",
   description: "Shivam Glotra's personal website",
   icons: {
