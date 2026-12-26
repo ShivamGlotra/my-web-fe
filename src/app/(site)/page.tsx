@@ -5,16 +5,18 @@ import { Hero } from "@/components/Hero/Hero";
 import { HowIWork } from "@/components/HowIWork";
 import { FeaturedProjects, MoreProjects } from "@/components/Projects";
 import { getSiteSettings } from "@/lib/contentful";
+import { pageMetadata } from "@/lib/metadata";
 import { Metadata } from "next";
 
 export const generateMetadata = async (): Promise<Metadata> => {
   const site = await getSiteSettings();
-  const name = [site.firstName, site?.middleName, site.lastName].filter(Boolean).join(" ");
 
-  return {
-    title: site.seo?.title ?? `${name} · ${site.role}`,
-    description: site.seo?.description,
-  };
+  return pageMetadata({
+    site,
+    title: site.seo.title,
+    description: site.seo.description,
+    path: "/",
+  });
 };
 
 const HomePage = () => {
