@@ -5,6 +5,7 @@ import { Hero } from "@/components/Hero/Hero";
 import { HowIWork } from "@/components/HowIWork";
 import { PersonJsonLd } from "@/components/PersonJsonLd";
 import { FeaturedProjects, MoreProjects } from "@/components/Projects";
+import { SectionUrlSync } from "@/components/SectionUrlSync";
 import { getSiteSettings } from "@/lib/contentful";
 import { pageMetadata } from "@/lib/metadata";
 import { Metadata } from "next";
@@ -23,6 +24,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
 const HomePage = () => {
   return (
     <>
+      <SectionUrlSync /> {/* Sync URL with section in view */}
       <PersonJsonLd /> {/* JSON-LD for SEO */}
       <Hero /> {/* plain */}
       <FeaturedProjects /> {/* band,  id="work" */}
