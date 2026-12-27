@@ -17,9 +17,9 @@ export const Footer = async () => {
         <nav aria-label="Footer">
           <ul className={styles.links}>
             <li>
-              <Link href="/privacy" variant="plain">
+              {/* <Link href="/privacy" variant="plain">
                 Privacy Policy
-              </Link>
+              </Link> */}
             </li>
             {site.socialLinks.map((link) => (
               <li key={link.href}>
