@@ -1,0 +1,21 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3125rem 0.8125rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--bs-body-color);
+  background: transparent;
+  border: 1px solid var(--site-line-strong);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

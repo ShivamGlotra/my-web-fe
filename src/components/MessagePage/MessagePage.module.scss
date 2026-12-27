@@ -1,0 +1,35 @@
+.page {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.25rem;
+  min-height: 65vh; // keeps the footer near the bottom
+  padding-block: clamp(3.5rem, 2rem + 6vw, 7rem);
+}
+
+.titleGroup {
+  display: grid;
+  gap: 0.875rem;
+  margin: 0;
+}
+
+.text {
+  max-width: 34em;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 47.99rem) {
+  .actions {
+    width: 100%;
+
+    > * {
+      flex: 1 1 100%;
+    }
+  }
+}

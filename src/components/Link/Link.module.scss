@@ -1,0 +1,45 @@
+.link {
+  color: var(--bs-link-color);
+  font-weight: 600;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-thickness 0.15s ease;
+}
+
+.inline {
+  text-decoration-line: underline;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  text-decoration-line: none;
+
+  &:hover {
+    text-decoration-line: underline;
+  }
+}
+
+// Must come after .link: same specificity, so the later rule wins.
+.plain {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration-line: none;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link {
+    transition: none;
+  }
+}

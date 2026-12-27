@@ -1,0 +1,23 @@
+.form {
+  display: grid;
+  gap: 1.125rem;
+}
+
+.submit {
+  width: 100%;
+}
+
+.success {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+}
+
+// Off-screen, not display: none: some bots skip fields hidden with display: none.
+.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

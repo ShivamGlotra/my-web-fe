@@ -1,0 +1,42 @@
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  color: var(--bs-body-color);
+  background-color: color-mix(in srgb, var(--tone) 8%, var(--bs-body-bg));
+  border: 1px solid var(--tone);
+  border-left-width: 4px;
+  border-radius: var(--bs-border-radius);
+}
+
+.error {
+  --tone: var(--site-danger);
+}
+
+.success {
+  --tone: var(--site-accent);
+}
+
+.icon {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.1em;
+  color: var(--tone);
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.text {
+  margin-top: 0.25rem;
+  font-size: 0.9375rem;
+
+  ul {
+    margin: 0.25rem 0 0;
+    padding-left: 1.25rem;
+  }
+}

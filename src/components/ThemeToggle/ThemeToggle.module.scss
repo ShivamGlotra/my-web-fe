@@ -1,0 +1,30 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  width: 2.75rem; // 44px touch target size
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--site-line-strong);
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--bs-body-color);
+  cursor: pointer;
+
+  &:hover {
+    border-color: var(--bs-body-color);
+  }
+}
+
+// Hiding the icons and only showing the one that matches the current theme
+.icon {
+  display: none;
+}
+
+html[data-theme-preference="light"] .light,
+html[data-theme-preference="dark"] .dark,
+html[data-theme-preference="system"] .system,
+html:not([data-theme-preference]) .system {
+  display: block;
+}
