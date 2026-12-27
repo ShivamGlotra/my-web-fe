@@ -6,13 +6,15 @@ import { formatProjectMeta } from "@/lib/format";
 import { Heading } from "@/components/Heading";
 import { TagList } from "@/components/Tag/Tag";
 import { Link } from "@/components/Link";
+import { Icon } from "@/components/Icon";
 
 type ProjectCardProps = {
   project: Project;
   variant?: "featured" | "compact";
+  label?: string;
 };
 
-export const ProjectCard = ({ project, variant = "featured" }: ProjectCardProps) => {
+export const ProjectCard = ({ project, label, variant = "featured" }: ProjectCardProps) => {
   const isFeatured = variant === "featured";
   const github = project.links?.github;
   const isLive = project.links?.live;
@@ -31,6 +33,11 @@ export const ProjectCard = ({ project, variant = "featured" }: ProjectCardProps)
         </Text>
       )}
 
+      {label && (
+        <Text size="label" accent>
+          {label}
+        </Text>
+      )}
       <Heading level={3} size={isFeatured ? "lg" : "md"}>
         {project.title}
       </Heading>
@@ -42,12 +49,12 @@ export const ProjectCard = ({ project, variant = "featured" }: ProjectCardProps)
       {isFeatured && <TagList label="Technologies" tags={project.stack} />}
 
       <div className={styles.links}>
-        {isLive && (
-          <Link href={`/projects/${project.slug}`} variant="plain">
-            View project
-            <span className="visually-hidden">{project.title}</span>
-          </Link>
-        )}
+        <Link href={`/projects/${project.slug}`} variant="plain">
+          View Details
+          <span className="visually-hidden">{project.title}</span>
+          <Icon name="arrowRight" className={styles.arrow} />
+        </Link>
+
         {isFeatured && github && (
           <Link href={github} variant="arrow">
             GitHub<span className="visually-hidden">: {project.title}</span>

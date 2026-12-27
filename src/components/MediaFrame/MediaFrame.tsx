@@ -8,14 +8,15 @@ type MediaFrameProps = {
   image?: ImageAsset;
   ratio?: AspectRatio;
   sizes: string;
+  preload?: boolean;
   className?: string;
 };
 
-export const MediaFrame = ({ image, ratio, sizes, className }: MediaFrameProps) => {
+export const MediaFrame = ({ image, ratio, sizes, preload, className }: MediaFrameProps) => {
   return (
     <div className={[styles.frame, className].filter(Boolean).join(" ")} style={{ aspectRatio: ratio }}>
       {image ? (
-        <SiteImage image={image} sizes={sizes} className={styles.image} />
+        <SiteImage image={image} sizes={sizes} className={styles.image} preload={preload} />
       ) : (
         <span className={styles.placeholder} aria-hidden="true" />
       )}
