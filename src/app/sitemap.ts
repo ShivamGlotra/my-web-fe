@@ -1,7 +1,16 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/metadata";
+import { getProjects } from "@/lib/contentful";
 
-// Only include the homepage in the sitemap for now. There are no other pages that need to be indexed by search engines yet.
-const sitemap = (): MetadataRoute.Sitemap => [{ url: SITE_URL }];
+const sitemap = async (): Promise<MetadataRoute.Sitemap> => {
+  const projects = await getProjects();
+
+  return [
+    {
+      url: SITE_URL,
+    },
+    ...projects.map((project) => ({ url: `${SITE_URL}/projects/${project.slug}` })),
+  ];
+};
 
 export default sitemap;

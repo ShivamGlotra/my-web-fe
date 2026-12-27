@@ -3,6 +3,7 @@ import styles from "./Icon.module.scss";
 
 const ICONS = {
   arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
+  arrowLeft: <path d="M19 12H5M11 6l-6 6 6 6" />,
   arrowUpRight: <path d="M7 17 17 7M8 7h9v9" />,
   download: <path d="M12 4v12M6 10l6 6 6-6M5 20h14" />,
   mail: (
