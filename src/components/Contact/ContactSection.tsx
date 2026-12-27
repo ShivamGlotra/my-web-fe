@@ -8,10 +8,6 @@ import { Text } from "@/components/Text";
 import Link from "next/link";
 import styles from "./ContactSection.module.scss";
 
-const FEATURES = {
-  contactForm: process.env.NODE_ENV !== "production", // Disable contact form in production until we have a backend to handle it
-} as const;
-
 export const ContactSection = async () => {
   const [contact, site] = await Promise.all([getContactContent(), getSiteSettings()]);
 
@@ -43,14 +39,12 @@ export const ContactSection = async () => {
           <Link href={mailto}>{site.email}</Link>
         </div>
 
-        {FEATURES.contactForm && (
-          <Card padding="lg" className={styles.formCard}>
-            <Heading level={3} size="md" id="contact-form-heading">
-              Send a message
-            </Heading>
-            <ContactForm email={site.email} />
-          </Card>
-        )}
+        <Card padding="lg" className={styles.formCard}>
+          <Heading level={3} size="md" id="contact-form-heading">
+            Send a message
+          </Heading>
+          <ContactForm email={site.email} />
+        </Card>
       </div>
     </Section>
   );

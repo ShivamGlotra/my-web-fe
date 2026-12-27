@@ -5,21 +5,6 @@ export type ContactFormResponse = {
   message: string;
 };
 
-export const submitContactForm = async (values: ContactFormData): Promise<ContactFormResponse> => {
-  await new Promise((resolve) => setTimeout(resolve, 1000));
-  if (process.env.NODE_ENV !== "production" && values.name === "test fail") {
-    return {
-      success: false,
-      message: "Simulated failure for testing purposes.",
-    };
-  }
-
-  return {
-    success: true,
-    message: "Your contact form has been sent successfully.",
-  };
-};
-
 // Temporarily using the old api
 export const submitContactFormToEmail = async (values: ContactFormData): Promise<ContactFormResponse> => {
   try {
