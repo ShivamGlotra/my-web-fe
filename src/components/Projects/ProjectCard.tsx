@@ -17,7 +17,7 @@ type ProjectCardProps = {
 export const ProjectCard = ({ project, label, variant = "featured" }: ProjectCardProps) => {
   const isFeatured = variant === "featured";
   const github = project.links?.github;
-  const isLive = project.links?.live;
+  // const isLive = project.links?.live;
 
   return (
     <li className={[styles.card, styles[variant]].join(" ")}>
