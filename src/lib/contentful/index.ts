@@ -33,56 +33,56 @@ import { fetchPrinciples } from "@/lib/contentful/queries/collections/principles
 
 export const getSiteSettings = async (): Promise<SiteSettings> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return mapSiteSettings(await fetchSiteSettings());
 };
 
 export const getHero = async (): Promise<Hero> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return mapHero(await fetchHero());
 };
 
 export const getAbout = async (): Promise<About> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return mapAbout(await fetchAbout());
 };
 
 export const getContactContent = async (): Promise<ContactContent> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return mapContact(await fetchContact());
 };
 
 export const getSkillGroups = async (): Promise<SkillGroup[]> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return (await fetchSkillGroups()).map(mapSkillGroup);
 };
 
 export const getProjects = async (): Promise<Project[]> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return (await fetchProjects()).map(mapProjects);
 };
 
 export const getExperience = async (): Promise<Experience[]> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return (await fetchExperience()).map(mapExperience);
 };
 
 export const getPrinciples = async (): Promise<Principle[]> => {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
 
   return (await fetchPrinciples()).map(mapPrinciple);
 };
