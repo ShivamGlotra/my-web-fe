@@ -6,7 +6,6 @@ import { formatProjectMeta } from "@/lib/format";
 import { Heading } from "@/components/Heading";
 import { TagList } from "@/components/Tag/Tag";
 import { Link } from "@/components/Link";
-import { Icon } from "@/components/Icon";
 
 type ProjectCardProps = {
   project: Project;
@@ -49,10 +48,9 @@ export const ProjectCard = ({ project, label, variant = "featured" }: ProjectCar
       {isFeatured && <TagList label="Technologies" tags={project.stack} />}
 
       <div className={styles.links}>
-        <Link href={`/projects/${project.slug}`} variant="plain">
+        <Link href={`/projects/${project.slug}`} variant="arrow">
           View Details
           <span className="visually-hidden">{project.title}</span>
-          <Icon name="arrowRight" className={styles.arrow} />
         </Link>
 
         {isFeatured && github && (
