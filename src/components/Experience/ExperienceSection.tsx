@@ -18,6 +18,7 @@ export const ExperienceSection = async () => {
       eyebrow="Experience"
       title={title}
       intro="Collaborating with cross-functional teams to build and ship scalable web, mobile, and backend solutions"
+      tone="band"
     >
       <ol className={styles.list}>
         {roles.map((job) => (
