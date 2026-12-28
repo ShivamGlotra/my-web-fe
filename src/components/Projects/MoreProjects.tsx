@@ -14,7 +14,6 @@ export const MoreProjects = async () => {
   return (
     <Section
       id="more-projects"
-      tone="band"
       title="More projects"
       intro={
         <>

@@ -17,7 +17,7 @@ export const FeaturedProjects = async () => {
   if (groups.length === 0) return null;
 
   return (
-    <Section id="work" className={styles.section} title="Featured Projects" tone="band">
+    <Section id="work" className={styles.section} title="Featured Projects">
       {groups.map(({ group, projects: groupProjects }) => {
         const labelId = `projects-${group}`;
 

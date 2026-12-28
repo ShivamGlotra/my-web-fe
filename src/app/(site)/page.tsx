@@ -27,10 +27,10 @@ const HomePage = () => {
       <SectionUrlSync /> {/* Sync URL with section in view */}
       <PersonJsonLd /> {/* JSON-LD for SEO */}
       <Hero /> {/* plain */}
-      <FeaturedProjects /> {/* band,  id="work" */}
-      <HowIWork /> {/* plain(default),  id="how" */}
-      <MoreProjects /> {/* band,  id="more-projects" */}
-      <ExperienceSection /> {/* plain(default), id="experience" */}
+      <ExperienceSection /> {/* band, id="experience" */}
+      <FeaturedProjects /> {/* plain(default),  id="work" */}
+      <HowIWork /> {/* band,  id="how" */}
+      <MoreProjects /> {/* plain(default),  id="more-projects" */}
       <About /> {/* band,  id="about" */}
       <ContactSection /> {/* plain(default), id="contact" */}
     </>
