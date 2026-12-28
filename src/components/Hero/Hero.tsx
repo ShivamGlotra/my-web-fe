@@ -26,7 +26,9 @@ export const Hero = async () => {
             </hgroup>
 
             <Text size="lead" className={styles.intro}>
-              {hero.intro} <strong>{hero.question}</strong>
+              {hero.intro}
+              <br />
+              <strong>{hero.question}</strong>
             </Text>
 
             <div className={styles.actions}>

@@ -9,8 +9,9 @@ export const HowIWork = async () => {
     <Section
       id="how"
       eyebrow="How I work"
-      title="What I bring to a development team"
-      intro="Five habits from three developer roles and years of running a busy restaurant floor."
+      title="My Problem-Solving Approach"
+      intro="Habits I've developed through my experience in software engineering and restaurant management."
+      tone="band"
     >
       <ul className={styles.grid}>
         {principles.map((principle) => (
