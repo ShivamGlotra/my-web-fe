@@ -20,7 +20,7 @@ export const Header = async () => {
   return (
     <header className={styles.header}>
       <Container className={styles.inner}>
-        <Link href="#top" variant="plain" className={styles.brand}>
+        <Link href="/#top" variant="plain" className={styles.brand}>
           {firstName} {middleName && `${middleName} `} <em>{lastName}</em>
         </Link>
 
