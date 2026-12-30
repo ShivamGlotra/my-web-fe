@@ -30,7 +30,7 @@ export const AboutTimeline = ({ timeline }: AboutTimelineProps) => {
               {entry.learnings && entry.learnings.length > 0 && (
                 <div className={styles.learnings}>
                   <Text size="label" accent id={learningsId}>
-                    What I keep learning
+                    What I learned
                   </Text>
                   <ul aria-labelledby={learningsId}>
                     {entry.learnings.map((item, index) => (
