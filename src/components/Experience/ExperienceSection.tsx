@@ -10,14 +10,14 @@ export const ExperienceSection = async () => {
 
   if (roles.length === 0) return null;
 
-  const title = "Three developer roles since 2025"; // fetch from contentful
+  const title = "My Professional Background"; // fetch from contentful
 
   return (
     <Section
       id="experience"
       eyebrow="Experience"
       title={title}
-      intro="Collaborating with cross-functional teams to build and ship scalable web, mobile, and backend solutions"
+      intro="Experience across software engineering roles at startups and large enterprises, alongside leadership and team management experience."
       tone="band"
     >
       <ol className={styles.list}>

@@ -42,10 +42,10 @@ export const Hero = async () => {
             </div>
 
             {site.availability.open && (
-              <Text size="small" className={styles.availability}>
-                <span className={styles.dot} aria-hidden="true" />
-                {site.availability.label}
-              </Text>
+              <div className={styles.availability}>
+                <Text className={styles.status}>{site.availability.label}</Text>
+                {site.availabilityDetail && <Text className={styles.detail}>{site.availabilityDetail}</Text>}
+              </div>
             )}
           </div>
 
