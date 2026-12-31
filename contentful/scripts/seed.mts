@@ -152,6 +152,7 @@ await createEntry(
     email: site.email,
     availabilityOpen: site.availability.open,
     availabilityLabel: site.availability.label,
+    availabilityDetail: site.availabilityDetail,
     affiliations: site.affiliations,
     cv: cvId ? link(cvId, "Asset") : undefined,
     socialLinks: socialLinkIds.map((id) => link(id)),

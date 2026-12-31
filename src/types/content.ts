@@ -24,6 +24,7 @@ export type SiteSettings = {
   location: string;
   email: string;
   availability: { open: boolean; label: string };
+  availabilityDetail?: string;
   /** "Where I've worked and studied" row. */
   affiliations: string[];
   cvUrl: string;

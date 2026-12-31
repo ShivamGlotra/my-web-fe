@@ -97,6 +97,7 @@ export const mapSiteSettings = (entry: SiteSettingsEntry): SiteSettings => {
       open: fields.availabilityOpen,
       label: fields.availabilityLabel ?? "",
     },
+    availabilityDetail: fields.availabilityDetail,
     affiliations: fields.affiliations ?? [],
     cvUrl: assetUrl(fields.cv) ?? "",
     socialLinks,
