@@ -133,6 +133,7 @@ const initialModel: MigrationFunction = async function (migration, context) {
     });
     yesNo(t, "availabilityOpen", "Open to work", { required: true });
     text(t, "availabilityLabel", "Availability label", { required: true });
+    text(t, "availabilityDetail", "Availability detail");
     textList(t, "affiliations", "Affiliations");
     pdf(t, "cv", "CV", { required: true });
     refs(t, "socialLinks", "Social links", ["socialLink"]);

@@ -37,22 +37,19 @@
 }
 
 .availability {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: 0.5rem;
+  margin-top: 0.5rem; // adds to the 1.5rem gap from .content
+  padding-left: 0.875rem;
+  border-left: 2px solid var(--site-accent);
 }
 
-.dot {
-  flex: none;
-  width: 0.625rem;
-  height: 0.625rem;
-  border-radius: 50%;
-  background-color: var(--site-accent);
-  // a gap ring, then a thin outer ring
-  box-shadow:
-    0 0 0 3px var(--bs-body-bg),
-    0 0 0 4px var(--site-line-strong);
+.availability .status {
+  font-size: 0.89375rem; // 14.3px
+  font-weight: 500;
+}
+
+.availability .detail {
+  color: var(--bs-secondary-color);
+  font-size: 0.8125rem; // 13px
 }
 
 @media (min-width: 64rem) {

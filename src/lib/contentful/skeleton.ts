@@ -44,6 +44,7 @@ export type SiteSettingsSkeleton = EntrySkeletonType<
     email: EntryFieldTypes.Symbol;
     availabilityOpen: EntryFieldTypes.Boolean;
     availabilityLabel?: EntryFieldTypes.Symbol;
+    availabilityDetail?: EntryFieldTypes.Symbol;
     affiliations?: SymbolList;
     cv?: EntryFieldTypes.AssetLink;
     socialLinks?: RefList<SocialLinkSkeleton>;

@@ -16,6 +16,7 @@ export const siteSettings = {
   location: "Toronto, Canada",
   email: "shivam.glotra.43@gmail.com",
   availability: { open: true, label: "Open to developer and co-op roles · Toronto or remote" },
+  availabilityDetail: "Toronto or remote",
   affiliations: ["goeasy", "Soudelka Technologies", "Connect2Network", "York University", "Sheridan College"],
   cvUrl: "/cv.pdf",
   socialLinks: [
